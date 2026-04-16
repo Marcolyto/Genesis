@@ -1,0 +1,40 @@
+# Python cache/build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime databases, journals and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+server/world.db*
+
+# Runtime logs and generated reports
+*.log
+reports/*.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
